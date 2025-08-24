@@ -2,8 +2,7 @@ import About from "./Components/About";
 import Footer from "./Components/Footer";
 import Header from "./Components/Header";
 import Project from "./Components/Project";
-import Contact
- from "./Components/Contact";
+import Contact from "./Components/Contact";
 import appCss from "./Styles/Styles.css"
 import {BrowserRouter,Routes,Link,Route} from "react-router-dom"
 const app=()=>{

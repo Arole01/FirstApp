@@ -62,3 +62,9 @@ footer p{
     color:aqua;
     background-color: white;
 }
+
+.contact {
+    color: orange;
+    background-color: white;
+    font-size: 50px;
+}
