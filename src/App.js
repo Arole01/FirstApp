@@ -2,6 +2,8 @@ import About from "./Components/About";
 import Footer from "./Components/Footer";
 import Header from "./Components/Header";
 import Project from "./Components/Project";
+import Contact
+ from "./Components/Contact";
 import appCss from "./Styles/Styles.css"
 import {BrowserRouter,Routes,Link,Route} from "react-router-dom"
 const app=()=>{
@@ -23,6 +25,7 @@ const app=()=>{
       <About name="Peter" language = "Angular"/>
       <About name="John" language = "Vue"/> */}
       {/* <Project/> */}
+      <Contact/>
       <Footer/>
       <h1>
         Hello my name is David
